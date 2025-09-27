@@ -1,0 +1,41 @@
+CompileFlags:
+    Add:
+        - -I/Users/marvin/qmk_firmware
+        - -I/Users/marvin/qmk_firmware/quantum
+        - -I/Users/marvin/qmk_firmware/tmk_core
+        - -I/Users/marvin/qmk_firmware/platforms
+        - -I/Users/marvin/qmk_firmware/lib
+        - -I/Users/marvin/qmk_firmware/tmk_core/common
+        - -I/Users/marvin/qmk_firmware/quantum/keymap_extras
+        - -I/Users/marvin/qmk_firmware/drivers
+        - -I/Users/marvin/qmk_firmware/keyboards
+        - -I/Users/marvin/qmk_firmware/keyboards/keychron
+        - -I/Users/marvin/qmk_firmware/keyboards/keychron/k8_pro
+        - -I/Users/marvin/qmk_firmware/keyboards/keychron/k8_pro/iso/rgb
+        - -std=c11
+        - -DQMK_KEYBOARD_H="quantum.h"
+        - -DMATRIX_ROWS=6
+        - -DMATRIX_COLS=17
+        - -DLAYOUT_tkl_iso=LAYOUT_tkl_iso
+        - -DVIA_ENABLE
+        - -DVIAL_ENABLE
+        - -DKEYBOARD_keychron_k8_pro_iso_rgb
+        - -DKEYMAP_marvin
+        - -DKC_SNAP=KC_F13
+        - -DKC_SIRI=KC_F14
+        - -DKC_LOPTN=KC_LALT
+        - -DKC_LCMMD=KC_LGUI
+        - -DKC_RCMMD=KC_RGUI
+        - -DKC_ROPTN=KC_RALT
+        - -DKC_CTANA=KC_F15
+        - -DBT_HST1=KC_F16
+        - -DBT_HST2=KC_F17
+        - -DBT_HST3=KC_F18
+        - -DBAT_LVL=KC_F19
+        - -Wno-unknown-pragmas
+        - -Wno-unused-parameter
+        - -Wno-missing-field-initializers
+        - -Wno-implicit-function-declaration
+    Remove:
+        - -mno-thumb-interwork
+        - -Werror
